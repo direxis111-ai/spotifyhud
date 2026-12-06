@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifylyrics",
+  "version": "${version}",
+  "name": "Spotify Lyrics HUD",
+  "description": "Pokazuje aktualną piosenkę ze Spotify i zsynchronizowany tekst w zaokrąglonym okienku. Motywy kolorystyczne + GUI.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.spotifylyrics.SpotifyLyricsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
